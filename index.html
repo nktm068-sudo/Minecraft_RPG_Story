@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minecraft RPG Survival</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <!-- Шапка с характеристиками -->
+        <div class="stats-panel">
+            <div class="stat">❤️ Здоровье: <span id="hp">100</span></div>
+            <div class="stat">💎 Алмазы: <span id="diamonds">0</span></div>
+            <div class="stat">🎒 Инвентарь: <span id="inventory">Пусто</span></div>
+        </div>
+
+        <!-- Экран истории -->
+        <div class="story-screen" id="story_text">
+            Загрузка игрового мира...
+        </div>
+
+        <!-- Кнопки выбора действий -->
+        <div class="action-panel">
+            <button class="btn btn-choice" id="btn_1" onclick="selectChoice(0)">Действие 1</button>
+            <button class="btn btn-choice" id="btn_2" onclick="selectChoice(1)">Действие 2</button>
+            <button class="btn btn-choice" id="btn_3" onclick="selectChoice(2)">Действие 3</button>
+            <button class="btn btn-restart" id="btn_restart" onclick="restartGame()" style="display: none;">🔄 Начать заново</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
